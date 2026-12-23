@@ -1,0 +1,6 @@
+{
+  "name": "BetAmakari — Mortgage Adviser Desk",
+  "description": "Bilingual (Amharic & English) mortgage adviser dashboard with AI meeting transcription, fact-find pre-population, configurable lender templates, missing information detection, AI draft letters, and PDF/Word/CSV export.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
